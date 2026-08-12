@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'assiette algeroise — Restaurant familial à Alger Centre</title>
+  <meta name="description" content="L'assiette algeroise, restaurant familial à Alger Centre. Café d'exception, desserts et glaces maison. Ouvert tous les jours de 07h00 à 00h00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- Header / Navigation fixe      -->
+  <!-- ============================= -->
+  <header class="header" id="header">
+    <nav class="navbar">
+      <a href="#accueil" class="logo">L'assiette <span>algeroise</span></a>
+
+      <!-- Bouton menu burger (mobile) -->
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#accueil" class="nav-link">Accueil</a></li>
+        <li><a href="#carte" class="nav-link">Menu</a></li>
+        <li><a href="#evenements" class="nav-link">Événements</a></li>
+        <li><a href="#avis" class="nav-link">Avis</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============================= -->
+    <!-- Hero Section — Split Screen   -->
+    <!-- ============================= -->
+    <section class="hero" id="accueil">
+      <div class="hero-grid">
+
+        <!-- Colonne gauche : texte -->
+        <div class="hero-text">
+          <p class="hero-kicker">Alger Centre · Depuis toujours au cœur du quartier</p>
+          <h1 class="hero-title">Le goût d'Alger, <br>l'accueil d'une famille</h1>
+          <p class="hero-subtitle">
+            Une ambiance familiale, une équipe accueillante, souriante et aux petits soins.
+            Ici, chaque visite se savoure comme un moment de partage — du petit café du matin
+            jusqu'au dessert du soir.
+          </p>
+          <div class="hero-actions">
+            <a href="#carte" class="btn btn-primary">Découvrir nos plats</a>
+            <a href="#contact" class="btn btn-outline">Nous trouver</a>
+          </div>
+          <div class="hero-infos">
+            <div class="hero-info-item">
+              <span class="hero-info-label">Horaires</span>
+              <span class="hero-info-value">Tous les jours · 07h00 – 00h00</span>
+            </div>
+            <div class="hero-info-item">
+              <span class="hero-info-label">Budget</span>
+              <span class="hero-info-value">1 000 – 2 000 DA / pers.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonne droite : image réelle du restaurant -->
+        <div class="hero-image-wrap">
+          <img
+            src="hero-bg.jpg"
+            alt="Comptoir d'accueil de L'assiette algeroise, à Alger Centre"
+            class="hero-img"
+            width="800"
+            height="900"
+          >
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- Section Notre Carte / Menu    -->
+    <!-- ============================= -->
+    <section class="menu-section" id="carte">
+      <div class="section-header">
+        <p class="section-kicker">Notre carte</p>
+        <h2 class="section-title">Le menu complet</h2>
+        <p class="section-text">
+          Des entrées aux desserts, en passant par les grillades, les pâtes et nos
+          boissons chaudes — tout ce que L'assiette algeroise a à vous offrir.
+        </p>
+      </div>
+
+      <!-- Navigation par onglets -->
+      <div class="menu-tabs" role="tablist" aria-label="Catégories du menu">
+        <button class="menu-tab active" role="tab" aria-selected="true" aria-controls="panel-entrees" id="tab-entrees" data-tab="entrees">Nos Salades &amp; Entrées</button>
+        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-plats" id="tab-plats" data-tab="plats">Plats Consistants</button>
+        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-pates" id="tab-pates" data-tab="pates">Pâtes, Pizzas &amp; Petites Faims</button>
+        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-sucre" id="tab-sucre" data-tab="sucre">L'instant Sucré</button>
+        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-boissons" id="tab-boissons" data-tab="boissons">Boissons &amp; Cocktails</button>
+      </div>
+
+      <!-- Panneaux de contenu (un seul visible à la fois) -->
+      <div class="menu-panels">
+
+        <!-- ===== Catégorie 1 : Salades & Entrées ===== -->
+        <article class="menu-category menu-panel active" role="tabpanel" id="panel-entrees" aria-labelledby="tab-entrees" data-panel="entrees">
+          <h3 class="menu-category-title">Nos Salades &amp; Entrées</h3>
+
+          <div class="menu-subgroups-grid">
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Salades</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Salade césar</span><span class="menu-item-dots"></span><span class="menu-item-price">1000 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Salade niçoise</span><span class="menu-item-dots"></span><span class="menu-item-price">800 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Thon à la catalane</span><span class="menu-item-dots"></span><span class="menu-item-price">1100 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Tomate Mozzarella</span><span class="menu-item-dots"></span><span class="menu-item-price">900 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Salade Gourmande Algéroise</span><span class="menu-item-dots"></span><span class="menu-item-price">1500 DA</span></li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Soupes &amp; Omelette</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Soupe de poisson</span><span class="menu-item-dots"></span><span class="menu-item-price">700 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Soupe de légumes</span><span class="menu-item-dots"></span><span class="menu-item-price">500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Soupe crème volaille</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Chorba frik</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+                <li class="menu-item">
+                  <span class="menu-item-name">L'omelette algéroise</span><span class="menu-item-dots"></span><span class="menu-item-price">500 DA</span>
+                </li>
+                <li class="menu-item-note">Accompagnée de salade verte</li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Bourak</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Bourak viande (2 pièces)</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Bourak poulet (2 pièces)</span><span class="menu-item-dots"></span><span class="menu-item-price">450 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Bourak crevettes (2 pièces)</span><span class="menu-item-dots"></span><span class="menu-item-price">750 DA</span></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== Catégorie 2 : Viandes, Volailles & Poissons ===== -->
+        <article class="menu-category menu-panel" role="tabpanel" id="panel-plats" aria-labelledby="tab-plats" data-panel="plats">
+          <h3 class="menu-category-title">Plats Consistants</h3>
+
+          <div class="menu-subgroups-grid">
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Viandes</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Steak de bœuf haché 200gr</span><span class="menu-item-dots"></span><span class="menu-item-price">1800 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Entrecôte de bœuf</span><span class="menu-item-dots"></span><span class="menu-item-price">2500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Filet de bœuf</span><span class="menu-item-dots"></span><span class="menu-item-price">2800 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Brochette royale mix</span><span class="menu-item-dots"></span><span class="menu-item-price">2500 DA</span></li>
+                <li class="menu-item-note">Suppléments sauce : champignon, fromage, poivre, roquefort</li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Volailles</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Brochettes de poulet mariné</span><span class="menu-item-dots"></span><span class="menu-item-price">1500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Suprême de poulet grillé</span><span class="menu-item-dots"></span><span class="menu-item-price">1500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Escalope de poulet, crème champignons</span><span class="menu-item-dots"></span><span class="menu-item-price">1500 DA</span></li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Poissons</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Dorade grillée</span><span class="menu-item-dots"></span><span class="menu-item-price">2200 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Tranche d'espadon grillée</span><span class="menu-item-dots"></span><span class="menu-item-price">2500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Crevettes grillées</span><span class="menu-item-dots"></span><span class="menu-item-price">2500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Merlan friture</span><span class="menu-item-dots"></span><span class="menu-item-price">2200 DA</span></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== Catégorie 3 : Pâtes, Pizzas & Petites Faims ===== -->
+        <article class="menu-category menu-panel" role="tabpanel" id="panel-pates" aria-labelledby="tab-pates" data-panel="pates">
+          <h3 class="menu-category-title">Pâtes, Pizzas &amp; Petites Faims</h3>
+
+          <div class="menu-subgroups-grid">
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Pasta</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Spaghetti bolognaise</span><span class="menu-item-dots"></span><span class="menu-item-price">1200 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Penne au saumon</span><span class="menu-item-dots"></span><span class="menu-item-price">1400 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Penne aux quatre fromages</span><span class="menu-item-dots"></span><span class="menu-item-price">1000 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Tagliatelles au poulet</span><span class="menu-item-dots"></span><span class="menu-item-price">1200 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Risotto crevettes crémeux</span><span class="menu-item-dots"></span><span class="menu-item-price">1800 DA</span></li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Gratins</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Gratin poulet</span><span class="menu-item-dots"></span><span class="menu-item-price">1000 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Gratin viande</span><span class="menu-item-dots"></span><span class="menu-item-price">1200 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Gratin crevettes</span><span class="menu-item-dots"></span><span class="menu-item-price">1500 DA</span></li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Nos Pizzas</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Marguerite</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Napolitaine</span><span class="menu-item-dots"></span><span class="menu-item-price">700 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Végétarienne</span><span class="menu-item-dots"></span><span class="menu-item-price">700 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Thon</span><span class="menu-item-dots"></span><span class="menu-item-price">800 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Viande</span><span class="menu-item-dots"></span><span class="menu-item-price">900 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">03 Fromages</span><span class="menu-item-dots"></span><span class="menu-item-price">900 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Chef</span><span class="menu-item-dots"></span><span class="menu-item-price">1100 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">04 Saisons</span><span class="menu-item-dots"></span><span class="menu-item-price">1000 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Poulet</span><span class="menu-item-dots"></span><span class="menu-item-price">900 DA</span></li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Tacos &amp; Burgers</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Tacos poulet</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Tacos viande</span><span class="menu-item-dots"></span><span class="menu-item-price">700 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Tacos mixte</span><span class="menu-item-dots"></span><span class="menu-item-price">800 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">MeatBurger viande</span><span class="menu-item-dots"></span><span class="menu-item-price">700 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">MeatBurger poulet</span><span class="menu-item-dots"></span><span class="menu-item-price">650 DA</span></li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Petites faims</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Club sandwich thon ou poulet</span><span class="menu-item-dots"></span><span class="menu-item-price">700 DA</span></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== Catégorie 4 : L'instant Sucré ===== -->
+        <article class="menu-category menu-panel" role="tabpanel" id="panel-sucre" aria-labelledby="tab-sucre" data-panel="sucre">
+          <h3 class="menu-category-title">L'instant Sucré</h3>
+
+          <div class="menu-subgroups-grid">
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Crêpes &amp; Gaufres</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Chocolat</span><span class="menu-item-dots"></span><span class="menu-item-price">500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Chocolat banane</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Chocolat ananas</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Chocolat 2 fruits</span><span class="menu-item-dots"></span><span class="menu-item-price">700 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Chocolat 3 fruits</span><span class="menu-item-dots"></span><span class="menu-item-price">800 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">L'Assiette Algéroise — Surprise du Chef</span><span class="menu-item-dots"></span><span class="menu-item-price">1200 DA</span></li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Desserts &amp; Gâteaux</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Viennoiserie</span><span class="menu-item-dots"></span><span class="menu-item-price">200 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Nos tartes (citron, pomme, poire, fraise)</span><span class="menu-item-dots"></span><span class="menu-item-price">Selon saison</span></li>
+                <li class="menu-item"><span class="menu-item-name">Nos entremets</span><span class="menu-item-dots"></span><span class="menu-item-price">450 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Tiramisu</span><span class="menu-item-dots"></span><span class="menu-item-price">500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Cheesecake</span><span class="menu-item-dots"></span><span class="menu-item-price">500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Saint-Sébastien chocolat</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Fondant au chocolat</span><span class="menu-item-dots"></span><span class="menu-item-price">700 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Crème brûlée</span><span class="menu-item-dots"></span><span class="menu-item-price">450 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Mousse au chocolat</span><span class="menu-item-dots"></span><span class="menu-item-price">450 DA</span></li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Coupes de Glaces</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Bambino</span><span class="menu-item-dots"></span><span class="menu-item-price">500 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Panaché 2 boules</span><span class="menu-item-dots"></span><span class="menu-item-price">750 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Hawaï</span><span class="menu-item-dots"></span><span class="menu-item-price">1000 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Caprico</span><span class="menu-item-dots"></span><span class="menu-item-price">1000 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Chocolat liégeois</span><span class="menu-item-dots"></span><span class="menu-item-price">1000 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Banana split</span><span class="menu-item-dots"></span><span class="menu-item-price">1200 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Coupe maison</span><span class="menu-item-dots"></span><span class="menu-item-price">1200 DA</span></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== Catégorie 5 : Boissons & Cocktails ===== -->
+        <article class="menu-category menu-panel" role="tabpanel" id="panel-boissons" aria-labelledby="tab-boissons" data-panel="boissons">
+          <h3 class="menu-category-title">Boissons &amp; Cocktails</h3>
+
+          <div class="menu-subgroups-grid menu-subgroups-grid--3col">
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Cocktails &amp; Jus</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Pina colada</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Bora bora</span><span class="menu-item-dots"></span><span class="menu-item-price">700 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Blue Hawaï</span><span class="menu-item-dots"></span><span class="menu-item-price">400 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Jus de fruit frais</span><span class="menu-item-dots"></span><span class="menu-item-price">600 DA</span></li>
+              </ul>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Mojito, Frappé &amp; Milk-shake</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Classic, vanille, chocolat...</span><span class="menu-item-dots"></span><span class="menu-item-price">500 – 700 DA</span></li>
+              </ul>
+              <p class="menu-item-note">Une sélection de saveurs classiques et gourmandes, glacées ou frappées.</p>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup-title">Boissons Chaudes</h4>
+              <ul class="menu-items">
+                <li class="menu-item"><span class="menu-item-name">Café L'Or / Davidoff / Lavazza</span><span class="menu-item-dots"></span><span class="menu-item-price">250 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Espresso macchiato</span><span class="menu-item-dots"></span><span class="menu-item-price">350 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Cappuccino</span><span class="menu-item-dots"></span><span class="menu-item-price">400 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Lait chaud au chocolat</span><span class="menu-item-dots"></span><span class="menu-item-price">250 DA</span></li>
+                <li class="menu-item"><span class="menu-item-name">Thé à la menthe</span><span class="menu-item-dots"></span><span class="menu-item-price">250 DA</span></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- Section Événements             -->
+    <!-- ============================= -->
+    <section class="evenements" id="evenements">
+      <div class="evenements-card">
+        <p class="evenements-kicker">Privatisations &amp; Fêtes</p>
+        <h2 class="evenements-title">
+          Pour vos événements professionnels, anniversaires ou fêtes privées,
+          réservez dès maintenant&nbsp;!
+        </h2>
+        <p class="evenements-text">
+          Contactez-nous pour une expérience culinaire sur mesure qui ravira
+          vos invités.
+        </p>
+        <a href="tel:0563777503" class="evenements-phone">
+          <span class="evenements-phone-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"></path>
+            </svg>
+          </span>
+          0563 777 503
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- Section Témoignages           -->
+    <!-- ============================= -->
+    <section class="avis" id="avis">
+      <div class="section-header">
+        <p class="section-kicker">Ils en parlent</p>
+        <h2 class="section-title">L'avis de nos clients</h2>
+        <p class="section-text">
+          Ce que nos habitués retiennent le plus : l'accueil, le sourire de l'équipe,
+          et des plats qui donnent envie de revenir.
+        </p>
+      </div>
+
+      <div class="temoignages-wrapper">
+
+        <button class="temoignage-arrow temoignage-arrow--prev" id="avis-prev" aria-label="Avis précédent">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6"></path>
+          </svg>
+        </button>
+
+        <div class="temoignages-grid" id="temoignages-grid">
+
+        <blockquote class="temoignage">
+          <div class="temoignage-etoiles" aria-label="Note : 5 étoiles sur 5">★★★★★</div>
+          <p class="temoignage-text">
+            Très bonne expérience ! On a été super bien accueillis, avec un service
+            simple et agréable, endroit familial. La rechta était vraiment excellente,
+            pleine de goût et bien faite comme il faut...
+          </p>
+          <footer class="temoignage-auteur">— Naura Ben</footer>
+        </blockquote>
+
+        <blockquote class="temoignage">
+          <div class="temoignage-etoiles" aria-label="Note : 5 étoiles sur 5">★★★★★</div>
+          <p class="temoignage-text">
+            Très belle découverte ! Le café est excellent, les desserts sont délicieux
+            et faits avec beaucoup de soin. L'équipe est incroyable : gentille, souriante
+            et aux petits soins. On s'y sent comme à la maison.
+          </p>
+          <footer class="temoignage-auteur">— Maria Boudissa</footer>
+        </blockquote>
+
+        <blockquote class="temoignage">
+          <div class="temoignage-etoiles" aria-label="Note : 5 étoiles sur 5">★★★★★</div>
+          <p class="temoignage-text">
+            L'accueil est très chaleureux. Les employés sont à l'écoute, attentionnés
+            et très accueillants. Les plats sont excellents et faits maison. Je
+            recommande clairement ce restaurant !
+          </p>
+          <footer class="temoignage-auteur">— Asma</footer>
+        </blockquote>
+
+        <blockquote class="temoignage">
+          <div class="temoignage-etoiles" aria-label="Note : 5 étoiles sur 5">★★★★★</div>
+          <p class="temoignage-text">
+            Très belle expérience, le personnel est chaleureux et nous avons été
+            très bien servis et ce que nous avons mangé était délicieux.
+          </p>
+          <footer class="temoignage-auteur">— Sam K. <span class="temoignage-pseudo">« Mimir »</span></footer>
+        </blockquote>
+
+        <blockquote class="temoignage">
+          <div class="temoignage-etoiles" aria-label="Note : 5 étoiles sur 5">★★★★★</div>
+          <p class="temoignage-text">
+            Endroit très sympathique et surtout familial. Repas délicieux et abordable
+            et surtout merci beaucoup à Toufik, un serveur très professionnel et
+            sympathique.
+          </p>
+          <footer class="temoignage-auteur">— Nassima Issaad</footer>
+        </blockquote>
+
+        <blockquote class="temoignage">
+          <div class="temoignage-etoiles" aria-label="Note : 5 étoiles sur 5">★★★★★</div>
+          <p class="temoignage-text">
+            Super endroit à Alger, équipe accueillante et cuisine avec un excellent
+            rapport qualité prix. Je recommande à tout le monde.
+          </p>
+          <footer class="temoignage-auteur">— Sébastien Cano</footer>
+        </blockquote>
+
+        </div>
+
+        <button class="temoignage-arrow temoignage-arrow--next" id="avis-next" aria-label="Avis suivant">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18l6-6-6-6"></path>
+          </svg>
+        </button>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= -->
+  <!-- Section Contact                -->
+  <!-- ============================= -->
+  <section class="contact-section" id="contact">
+    <div class="section-header contact-header">
+      <p class="section-kicker">Contact</p>
+      <h2 class="section-title">Venez nous rendre visite</h2>
+      <p class="section-text">
+        Au cœur d'Alger Centre, L'assiette algeroise vous accueille du matin
+        jusqu'à minuit, pour un café, un repas ou un dessert entre amis.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- Colonne gauche : informations en cartes -->
+      <div class="contact-infos">
+
+        <div class="contact-card">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="contact-card-body">
+            <h3 class="contact-card-title">Adresse</h3>
+            <p class="contact-card-text">1 Ter, Rue Didouche Mourad<br>Alger Centre, 16000</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3.5 2"></path>
+            </svg>
+          </div>
+          <div class="contact-card-body">
+            <h3 class="contact-card-title">Horaires</h3>
+            <p class="contact-card-text">Ouvert tous les jours<br>de 07h00 à 00h00</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="13" rx="2"></rect>
+              <path d="M3 10h18"></path>
+              <path d="M7 15h4"></path>
+            </svg>
+          </div>
+          <div class="contact-card-body">
+            <h3 class="contact-card-title">Budget moyen</h3>
+            <p class="contact-card-text">1 000 – 2 000 DA / pers.</p>
+          </div>
+        </div>
+
+        <!-- Réseaux sociaux + bouton d'itinéraire -->
+        <div class="contact-social-cta">
+          <div class="contact-social">
+            <a
+              href="https://www.instagram.com/lassiettealgeroise/?hl=fr"
+              class="social-link"
+              target="_blank"
+              rel="noopener"
+              aria-label="Suivre L'assiette algeroise sur Instagram"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.2" cy="6.8" r="1"></circle>
+              </svg>
+            </a>
+            <a
+              href="https://www.facebook.com/Lassiettealgeroise/?ref=PROFILE_EDIT_xav_ig_profile_page_web#"
+              class="social-link"
+              target="_blank"
+              rel="noopener"
+              aria-label="Suivre L'assiette algeroise sur Facebook"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 4h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V4Z"></path>
+              </svg>
+            </a>
+          </div>
+
+          <a
+            href="https://www.google.com/maps?q=1+Ter+Rue+Didouche+Mourad,+Alger+Centre+16000"
+            class="btn-itineraire"
+            target="_blank"
+            rel="noopener"
+          >
+            Obtenir l'itinéraire
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="M13 6l6 6-6 6"></path>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Colonne droite : carte Google Maps -->
+      <div class="contact-map">
+        <iframe
+          src="https://www.google.com/maps?q=1+Ter+Rue+Didouche+Mourad,+Alger+Centre+16000&output=embed"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localisation de L'assiette algeroise sur Google Maps"
+        ></iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- Footer                        -->
+  <!-- ============================= -->
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>&copy; <span id="annee-courante"></span> L'assiette algeroise — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
